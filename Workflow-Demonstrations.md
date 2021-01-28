@@ -1,6 +1,5 @@
-# Workflow Demonstrations
 
-## Continuity of Care: Client Registry
+# Continuity of Care: Client Registry
 
 This tutorial demonstrates the FHIR-based synhronization of patient data between iSantePlus instances. 
 
@@ -12,7 +11,7 @@ The demonstrated communication workflow involves the following components:
 The communication between these systems utilizes the FHIR clinical data standard for representing clinical data, and is orchestrated by the [OpenHIM](http://openhim.org/) middleware. 
 
 
-### Patient Creation and Import - The MPI Workflow
+## Patient Creation and Import - The MPI Workflow
 **[Link to Video](https://youtu.be/WK5n3jDmkfk)**
 
 For the first part of this tutorial, we'll be using the MPI to synchronize patient registration data across two iSantePlus instances. 
@@ -57,7 +56,7 @@ For the first part of this tutorial, we'll be using the MPI to synchronize patie
 ![Patient Creation](screenshots/mpi_9.1_updated_mpi.png)
 
 
-## Continuity of Care: Shared Health Record
+# Continuity of Care: Shared Health Record
 
 **[Link to Video](https://youtu.be/9S8CGI-5vl0)**
 
@@ -93,6 +92,7 @@ add some additional clinical data, and see this information represented in the C
     e. Click on the `Visit` tab and click `End Visit`
     
 **VI) View the updated Medical History in the CCD Document**
+
 1. Go back to https://isanteplusdemo.com/openmrs/
 
 2. Find your patient and navigate to their chart
@@ -105,9 +105,9 @@ add some additional clinical data, and see this information represented in the C
 
 6. Notice the updated information in the CCD document. 
 
-## Login Information
+# Login Information
 
-### iSantePlus
+## iSantePlus
 
 **iSantePlus Instance #1**  
 https://isanteplusdemo.com/openmrs
@@ -119,12 +119,12 @@ https://isanteplus-test.sedish-haiti.org/openmrs/
 - user: admin
 - password: Admin123
 
-#### OpenCR Console
+## OpenCR Console
 https://opencr.sedish-haiti.org/crux/#/Login
 
 **Login Info**
 - user: root@intrahealth.org
 - password: intrahealth
 
-#### OpenHIM
+## OpenHIM
 https://openhim.sedish-haiti.org/
