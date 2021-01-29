@@ -53,7 +53,7 @@ For the second part of this tutorial, we will be using the patient from the step
 To start, we will import this patient in the second iSantePlus instance, review the Continuity of Care document (CCD) for the patient,
 add some additional clinical data, and see this information represented in the CCD of the original instance.
 
-**I) Create some medical history on each instance
+**I) Create some medical history on each instance**
 1. Fill in some visits, requests, allergies, etc. on isanteplusdemo.com/openmrs and isanteplus-test.sedish-haiti.org/openmrs
 
 **II) View CCD for patient**
