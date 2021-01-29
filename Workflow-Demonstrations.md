@@ -61,7 +61,7 @@ add some additional clinical data, and see this information represented in the C
 2. Click on the `Import` button to import the patient's CCD from the Shared Health Record.
 3. After a small delay, you should see the Patient's CCD. 
 
-**V) Create a bit of medical history on the other instance**
+**III) Create a bit of medical history on the other instance**
 1. Go back to your patient's chart, and add to the medical history a bit:
     a. Click on the `Edit` button in the `Allergies` section and add some allergy for the patient
     b. Click on `Start Visit` to begin a visit for the patient
@@ -69,7 +69,7 @@ add some additional clinical data, and see this information represented in the C
     d. Add some lab test requests.
     e. Click on the `Visit` tab and click `End Visit`
     
-**VI) View the updated Medical History in the CCD Document**
+**IV) View the updated Medical History in the CCD Document**
 
 1. Go back to the patient registration summary for your patient.
 
